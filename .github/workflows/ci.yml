@@ -5,4 +5,4 @@ permissions:
   id-token: write
 jobs:
   ci:
-    uses: edithatogo/repository-standards/.github/workflows/node-ci.yml@88e8a900f1f3fa65e8b4ad0e25892eb95e31c4a3 # main
+    uses: edithatogo/repository-standards/.github/workflows/node-ci.yml@6faa4ea62abd85e5036ddc1f3d477de41b78a12c # main
